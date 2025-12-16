@@ -1,0 +1,10 @@
+# Requirements for app.py
+# All dependencies are from Python standard library:
+# - http.server
+# - socketserver
+# - argparse
+# - os
+# - sys
+#
+# Python 3.6+ required (for f-string support)
+

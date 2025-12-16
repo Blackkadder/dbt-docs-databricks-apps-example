@@ -1,0 +1,26 @@
+# Databricks App Configuration for dbt Documentation Server
+# This configuration file defines how the dbt docs app runs on Databricks
+
+command:
+  - python3
+  - app.py
+  - --directory
+  - 'target'
+
+env:
+  # Port configuration (can be overridden by command line)
+  - name: 'PORT'
+    value: '8080'
+  
+  # Host configuration
+  - name: 'HOST'
+    value: '0.0.0.0'
+  
+  # Directory where dbt docs are located
+  - name: 'DOCS_DIRECTORY'
+    value: 'target'
+  
+  # Optional: Set to 'true' to enable debug mode
+  - name: 'DEBUG'
+    value: 'false'
+
